@@ -26,3 +26,9 @@ Khi in, chọn khổ giấy trùng với PDF và tỷ lệ 100%.
 
 - `outputs/Anh-sang-PDF.html`: ứng dụng độc lập, bao gồm HTML, CSS và JavaScript, không có thư viện ngoài.
 - `outputs/Huong-dan.txt`: hướng dẫn sử dụng.
+- `docs/index.html`: bản web dành cho GitHub Pages.
+
+## GitHub Pages
+
+Chạy `node scripts/build-pages.cjs` sau khi cập nhật ứng dụng để đồng bộ bản web.
+Trong Settings → Pages, chọn Deploy from a branch, nhánh `main`, thư mục `/docs`.
