@@ -1,0 +1,20 @@
+ẢNH SANG PDF — HƯỚNG DẪN
+
+1. Mở file Anh-sang-PDF.html bằng Chrome hoặc Microsoft Edge.
+2. Chọn hoặc kéo thả nhiều ảnh vào khung chọn ảnh.
+3. Dùng ←, → để đổi thứ tự, ↻ để xoay, × để bỏ ảnh.
+4. Chọn khổ giấy, hướng giấy, số ảnh/trang và lề. Xem trước bên dưới.
+5. Bấm “Tải file PDF”, hoặc “Mở PDF để in” rồi nhấn Ctrl+P trong tab PDF.
+
+Khi in: chọn khổ giấy trùng với PDF, chọn kích thước thực hoặc tỷ lệ 100%.
+Chất lượng 150 dpi phù hợp nhu cầu thông thường; chọn 300 dpi cho chữ nhỏ.
+Ảnh luôn giữ đúng tỷ lệ và không bị cắt. Vùng trống được để trắng.
+
+Công cụ chạy ngay từ file, không cần cài đặt và không cần Internet.
+Ảnh được xử lý trên máy, không gửi đến máy chủ.
+JPG, PNG và WebP thường được hỗ trợ. HEIC, TIFF hoặc định dạng khác
+phụ thuộc trình duyệt; nếu không đọc được, hãy đổi sang JPG/PNG trước.
+Ảnh động được xuất thành ảnh tĩnh. PDF xuất chứa ảnh, không có OCR.
+Với nhiều ảnh lớn, nên chia thành từng đợt để tránh hết bộ nhớ.
+
+Bạn có thể chép file HTML sang máy khác để sử dụng.
